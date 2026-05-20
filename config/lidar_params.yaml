@@ -1,0 +1,11 @@
+lidar_rpc:
+  ros__parameters:
+    host: "172.16.100.202"     # 改成你的 UE 主机 IP
+    port: 41452
+    publish_rate_hz: 10.0
+    rpc_timeout_s: 2.0
+    frame_id: "lidar"
+    parent_frame_id: "world"
+    topic: "/lidar/points"
+    publish_tf: true
+    flip_y_for_ros: true
